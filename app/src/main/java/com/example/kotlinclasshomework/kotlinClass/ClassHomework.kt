@@ -10,6 +10,10 @@ package com.example.kotlinclasshomework.kotlinClass
  */
 fun main() {
     // TODO здесь нужно создать объект своего класса и вызывать у него методы haveLunch() и goHome()
+    
+    // Установка кодировки для вывода
+    System.setOut(java.io.PrintStream(System.out, true, "UTF-8"))
+
     val policeman = Policeman()
     policeman.haveLunch()
     policeman.goHome()
