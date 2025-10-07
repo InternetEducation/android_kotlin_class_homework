@@ -40,3 +40,9 @@ class Teamlead : Employee() {
 }
 
 // TODO здесь можно создать новый класс, который будет наследоваться от класса Employee. Не забудьте переопределить методы haveLunch() и goHome()
+class Policeman : Employee() {
+
+    override fun haveLunch() {
+        println("Иду на обед в 12:30 в кафе")
+    }
+}
