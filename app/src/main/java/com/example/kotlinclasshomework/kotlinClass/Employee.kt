@@ -45,4 +45,8 @@ class Policeman : Employee() {
     override fun haveLunch() {
         println("Иду на обед в 12:30 в кафе")
     }
+
+    override fun goHome() {
+        println("Еду домой в 18:00")
+    }
 }
